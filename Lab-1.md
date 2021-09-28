@@ -13,7 +13,7 @@ We began by building the base of the robot.  We added the batteries where they b
 
 In the first part, we programmed the Arduino Nano Every to rotate the servo motors, which allowed the robot to move forward. We added code to make it turn 90 degrees to the right, 90 degrees to the left, do a 180 turn, 270 degrees to the left, 270 degrees to the right, and do a 360 degree turn.
 
-In the second part of this lab, we added ultrasonic sensors to the front and sides of the breadboard. 
+In the second part of this lab, we added ultrasonic sensors to the front and sides of the breadboard. Once we were able to complete the wiring for this section, we wrote code and verified the ultrasonic sensors worked using the serial monitor. 
 
 # Photos
 
