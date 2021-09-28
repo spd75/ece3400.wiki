@@ -25,6 +25,10 @@ After we implemented the code, our robot was able to successfully complete the s
 # Photos
 [[https://github.com/spd75/ece3400/blob/main/IMG_0902.PNG]]
 
+[[https://github.com/spd75/ece3400/blob/main/IMG_0903.PNG]]
+
+[[https://github.com/spd75/ece3400/blob/main/IMG_0905.PNG]]
+
 
 # Video of Working Robot
 (File was too large to be embedded) - https://youtu.be/hTH1iRYtUkw
