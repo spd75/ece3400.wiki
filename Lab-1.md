@@ -26,6 +26,7 @@ After we implemented the code, our robot was able to successfully complete the s
 
 
 # Video of Working Robot
-
+(File was too large to be embedded)
+https://youtu.be/hTH1iRYtUkw
 
 # Serial Monitor Outputs
