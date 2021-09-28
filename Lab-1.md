@@ -22,6 +22,9 @@ We had difficulties programming for the last part because some of our hardware m
 
 After we implemented the code, our robot was able to successfully complete the sample maze provided in lab 1. Overall, I think this lab went great, and I am excited to keep working for lab 2! 
 
+# Video of Working Robot
+(File was too large to be embedded) - https://youtu.be/hTH1iRYtUkw
+
 # Photos
 [[https://github.com/spd75/ece3400/blob/main/IMG_0907.PNG]]
 
@@ -32,10 +35,6 @@ After we implemented the code, our robot was able to successfully complete the s
 [[https://github.com/spd75/ece3400/blob/main/IMG_0903.PNG]]
 
 [[https://github.com/spd75/ece3400/blob/main/IMG_0905.PNG]]
-
-
-# Video of Working Robot
-(File was too large to be embedded) - https://youtu.be/hTH1iRYtUkw
 
 # Serial Monitor Outputs
 [[https://github.com/spd75/ece3400/blob/main/IMG_0909.jpg]]
