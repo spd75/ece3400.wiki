@@ -11,11 +11,14 @@ For lab 1, we began working on our robot. Our goal for lab 1 was to make the rob
 
 We began by building the base of the robot.  We added the batteries where they belonged and attached the breadboard on top of the robot's base using velcro. We then connected the servo motors and wheels to the sides of the robot and connected its front bearing wheel. After this, we connected the Arduino Nano Every to the breadboard and began connecting the motors to the Arduino using wires.
 
-In the first part, we programmed the Arduino Nano Every to be able to move. We added code to make it turn 90 degrees to the right, 90 degrees to the left, do a 180 turn, 270 degrees to the left, 270 degrees to the right, and do a 360 degree turn.
+In the first part, we programmed the Arduino Nano Every to rotate the servo motors, which allowed the robot to move forward. We added code to make it turn 90 degrees to the right, 90 degrees to the left, do a 180 turn, 270 degrees to the left, 270 degrees to the right, and do a 360 degree turn.
+
+In the second part of this lab, we added ultrasonic sensors to the front and sides of the breadboard. 
 
 # Photos
 
 
 # Video of Working Robot
+
 
 # Serial Monitor Outputs
