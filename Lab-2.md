@@ -14,7 +14,11 @@ For the first part of the lab, we added three photo transistors for the robot to
 
 We placed a phototransistor on the front and sides of the robot.  Each phototransistor was connected to an analog pin and resistor.  This is shown in the diagram below.
 
+[[https://github.com/spd75/ece3400/blob/main/IMG_0923.PNG]]
+
 To test our robot's ability to accurately detect light, we also built a simple LED circuit to emulate the treasure.  We used the signal generator to send a 1kHz signal to the LED to generate the light.  We were then able to verify that the phototransistors were working by accurately displaying its readings to the Arduino serial monitor.
+
+[[https://github.com/spd75/ece3400/blob/main/IMG_0920.PNG]]
 
 For the second part of the lab, we successfully wired our 7-segment display.  For this part, we needed:
 - 7 segment display
