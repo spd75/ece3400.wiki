@@ -31,10 +31,10 @@ We spent most of our time wiring everything and debugging. Once we got the wirin
 
 # More Photos
 
-[[https://github.com/spd75/ece3400/blob/main/IMG_0926.jpeg]]
-
 [[https://github.com/spd75/ece3400/blob/main/IMG_0922.png]]
 
 [[https://github.com/spd75/ece3400/blob/main/IMG_0925.png]]
+
+[[https://github.com/spd75/ece3400/blob/main/IMG_0926.jpeg]]
 
 
