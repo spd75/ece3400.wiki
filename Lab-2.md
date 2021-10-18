@@ -29,3 +29,12 @@ For the second part of the lab, we successfully wired our 7-segment display.  Fo
 
 We spent most of our time wiring everything and debugging. Once we got the wiring correct, we ran the code and successfully displayed 0000 and then 2468 on the display.
 
+# More Photos
+
+[[https://github.com/spd75/ece3400/blob/main/IMG_0925.png]]
+
+[[https://github.com/spd75/ece3400/blob/main/IMG_0925.png]]
+
+[[https://github.com/spd75/ece3400/blob/main/IMG_0925.png]]
+
+
